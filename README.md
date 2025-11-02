@@ -9,4 +9,4 @@ Following are the technologies used --
     javascript
     unsplash public API 
 
-Click here to [Preview](https://image-search-app-un.netlify.app/)
+Click here to [Preview](https://image-search-app-in.netlify.app/)
